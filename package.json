@@ -1,0 +1,19 @@
+{
+  "name": "obada-quran-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mohamed Obada Quran application",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');['www/index.html','www/manifest.json','www/sw.js','www/media-session.js'].forEach(f=>{if(!fs.existsSync(f)){console.error('Missing '+f);process.exit(1)}});console.log('Web files OK')\"",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "6.1.2",
+    "@capacitor/app": "6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.1.2"
+  }
+}
